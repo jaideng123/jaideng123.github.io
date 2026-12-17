@@ -58,6 +58,8 @@ feed:
 # exclude:
 #   - .sass-cache/
 #   - .jekyll-cache/
+exclude:
+  - work/
 #   - gemfiles/
 #   - Gemfile
 #   - Gemfile.lock

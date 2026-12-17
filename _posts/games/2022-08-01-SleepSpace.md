@@ -53,6 +53,6 @@ Sleepily assembled over 2 weeks for the [August 2022 PIG-Squad Summer Slow Jam](
 
 **Project Length:** 2 weeks
 
-**TLDR Twitter Progress Thread:** [https://twitter.com/JaidenG123/status/1562240821885378560](https://twitter.com/JaidenG123/status/1562240821885378560)
+{% include tweet-thread.html slug="sleepspace" %}
 
-# [Read The Full Post-Mortem Here](/blog/2022/11/31/SleepSpaceRetro)
+# [Read The Full Post-Mortem Here](/blog/SleepSpaceRetro)

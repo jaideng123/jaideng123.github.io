@@ -1,0 +1,237 @@
+{
+ "slug": "sleepspace",
+ "game": "SleepSpace",
+ "root_id": "1562240821885378560",
+ "root_url": "https://x.com/JaidenG123/status/1562240821885378560",
+ "tweets": [
+  {
+   "id": "1562240821885378560",
+   "date": "Aug 24, 2022",
+   "date_iso": "2022-08-24 00:50:11",
+   "text_html": "I'm doing the August <a href=\"https://x.com/PIGSquad\">@PIGSquad</a> <a href=\"https://x.com/hashtag/summerslowjams\">#summerslowjams</a> with the Team Bouldy crew\nProgress thread:",
+   "counts": {
+    "replies": 0,
+    "retweets": 0,
+    "likes": 2,
+    "views": 0
+   },
+   "media": []
+  },
+  {
+   "id": "1562241331845799936",
+   "date": "Aug 24, 2022",
+   "date_iso": "2022-08-24 00:52:13",
+   "text_html": "<a href=\"https://x.com/PIGSquad\">@PIGSquad</a> (Note: i started this thread late so a lot of this is just catching up)\nWe decided we wanted to do a card-based tactics game so I started by prototyping a very simple card system",
+   "counts": {
+    "replies": 1,
+    "retweets": 1,
+    "likes": 2,
+    "views": 0
+   },
+   "media": [
+    {
+     "url": "https://video.twimg.com/ext_tw_video/1562241126144167937/pu/vid/1238x692/Qc-o7S9uboTpyu4V.mp4?tag=14",
+     "ext": "mp4",
+     "height": 692,
+     "width": 1238,
+     "duration": 12.91,
+     "src": "/assets/images/SleepSpace/twitter/1562241331845799936_0.mp4",
+     "type": "video",
+     "gif": false
+    }
+   ]
+  },
+  {
+   "id": "1562242005165432833",
+   "date": "Aug 24, 2022",
+   "date_iso": "2022-08-24 00:54:53",
+   "text_html": "The big thing we wanted the game to be about was territory control on a hex grid, so <a href=\"https://x.com/BMMader\">@BMMader</a> whipped up a really nice grid system that I then combined with the cards to do effects like this",
+   "counts": {
+    "replies": 1,
+    "retweets": 0,
+    "likes": 0,
+    "views": 0
+   },
+   "media": [
+    {
+     "url": "https://video.twimg.com/ext_tw_video/1562241816660807681/pu/vid/1222x688/45zRnK9gBdghE9SM.mp4?tag=14",
+     "ext": "mp4",
+     "height": 688,
+     "width": 1222,
+     "duration": 10.764,
+     "src": "/assets/images/SleepSpace/twitter/1562242005165432833_0.mp4",
+     "type": "video",
+     "gif": false
+    }
+   ]
+  },
+  {
+   "id": "1562243228216479745",
+   "date": "Aug 24, 2022",
+   "date_iso": "2022-08-24 00:59:45",
+   "text_html": "<a href=\"https://x.com/bordenary\">@bordenary</a> added some really clean tile materials and card art which went a long way towards making it feel less white-boxy",
+   "counts": {
+    "replies": 1,
+    "retweets": 0,
+    "likes": 0,
+    "views": 0
+   },
+   "media": [
+    {
+     "url": "https://video.twimg.com/ext_tw_video/1562242331041865729/pu/vid/1234x692/ktuJwKOV9PngWD57.mp4?tag=14",
+     "ext": "mp4",
+     "height": 692,
+     "width": 1234,
+     "duration": 45.875,
+     "src": "/assets/images/SleepSpace/twitter/1562243228216479745_0.mp4",
+     "type": "video",
+     "gif": false
+    }
+   ]
+  },
+  {
+   "id": "1562245233877798913",
+   "date": "Aug 24, 2022",
+   "date_iso": "2022-08-24 01:07:43",
+   "text_html": "After a lot of Cinemachine finagling I finally got the camera system working well and added some enemies along with The Boss (who just kinda floats menacingly)",
+   "counts": {
+    "replies": 1,
+    "retweets": 0,
+    "likes": 0,
+    "views": 0
+   },
+   "media": [
+    {
+     "url": "https://video.twimg.com/ext_tw_video/1562244967094837248/pu/vid/1280x718/XEHzeWGRN4LVS58e.mp4?tag=14",
+     "ext": "mp4",
+     "height": 718,
+     "width": 1280,
+     "duration": 10.123,
+     "src": "/assets/images/SleepSpace/twitter/1562245233877798913_0.mp4",
+     "type": "video",
+     "gif": false
+    }
+   ]
+  },
+  {
+   "id": "1562246377786073088",
+   "date": "Aug 24, 2022",
+   "date_iso": "2022-08-24 01:12:16",
+   "text_html": "The particle effects from <a href=\"https://x.com/BrandnGarcia\">@BrandnGarcia</a> really breathed life into all the tile flipping and made it pop",
+   "counts": {
+    "replies": 1,
+    "retweets": 0,
+    "likes": 1,
+    "views": 0
+   },
+   "media": [
+    {
+     "url": "https://video.twimg.com/ext_tw_video/1562245447271428096/pu/vid/1280x714/MqWZSVdHb4y8jU7Y.mp4?tag=14",
+     "ext": "mp4",
+     "height": 714,
+     "width": 1280,
+     "duration": 35.987,
+     "src": "/assets/images/SleepSpace/twitter/1562246377786073088_0.mp4",
+     "type": "video",
+     "gif": false
+    }
+   ]
+  },
+  {
+   "id": "1562247419802243073",
+   "date": "Aug 24, 2022",
+   "date_iso": "2022-08-24 01:16:24",
+   "text_html": "(This one catches up to today)\nI added in a card pickup mechanic to the game so it's actually a deck-builder\n(Also even more amazing art and effects from my team)",
+   "counts": {
+    "replies": 1,
+    "retweets": 0,
+    "likes": 1,
+    "views": 0
+   },
+   "media": [
+    {
+     "url": "https://video.twimg.com/ext_tw_video/1562246914422108160/pu/vid/1280x716/g3b5i0-nEviqYs8Q.mp4?tag=14",
+     "ext": "mp4",
+     "height": 716,
+     "width": 1280,
+     "duration": 18.616,
+     "src": "/assets/images/SleepSpace/twitter/1562247419802243073_0.mp4",
+     "type": "video",
+     "gif": false
+    }
+   ]
+  },
+  {
+   "id": "1562597662515679233",
+   "date": "Aug 25, 2022",
+   "date_iso": "2022-08-25 00:28:09",
+   "text_html": "Our game's protagonist lovingly crafted by <a href=\"https://x.com/ZRubyWorks\">@ZRubyWorks</a>",
+   "counts": {
+    "replies": 1,
+    "retweets": 0,
+    "likes": 1,
+    "views": 0
+   },
+   "media": [
+    {
+     "url": "https://pbs.twimg.com/media/Fa92JE8aMAEjsLz?format=jpg&name=orig",
+     "ext": "jpg",
+     "height": 735,
+     "width": 1235,
+     "duration": null,
+     "src": "/assets/images/SleepSpace/twitter/1562597662515679233_0.jpg",
+     "type": "image",
+     "gif": false
+    }
+   ]
+  },
+  {
+   "id": "1563925571125784577",
+   "date": "Aug 28, 2022",
+   "date_iso": "2022-08-28 16:24:47",
+   "text_html": "The main crux of the game is territory control and the Boss acts as force of nature, flipping large amounts of tiles every turn\n(S/O to <a href=\"https://x.com/hbc\">@hbc</a> and <a href=\"https://x.com/BrandnGarcia\">@BrandnGarcia</a> for these telegraph effects)",
+   "counts": {
+    "replies": 1,
+    "retweets": 0,
+    "likes": 0,
+    "views": 0
+   },
+   "media": [
+    {
+     "url": "https://video.twimg.com/ext_tw_video/1563924993452687360/pu/vid/1280x716/8FnVcgPltJ1gVji-.mp4?tag=14",
+     "ext": "mp4",
+     "height": 716,
+     "width": 1280,
+     "duration": 7.861,
+     "src": "/assets/images/SleepSpace/twitter/1563925571125784577_0.mp4",
+     "type": "video",
+     "gif": false
+    }
+   ]
+  },
+  {
+   "id": "1563926600953249792",
+   "date": "Aug 28, 2022",
+   "date_iso": "2022-08-28 16:28:52",
+   "text_html": "<a href=\"https://x.com/hbc\">@hbc</a> <a href=\"https://x.com/BrandnGarcia\">@BrandnGarcia</a> It can also do some more insidious things, like paralyzing your character",
+   "counts": {
+    "replies": 0,
+    "retweets": 0,
+    "likes": 0,
+    "views": 0
+   },
+   "media": [
+    {
+     "url": "https://video.twimg.com/ext_tw_video/1563925868053135361/pu/vid/1280x720/jYwwjS1kv6kkaQjR.mp4?tag=14",
+     "ext": "mp4",
+     "height": 720,
+     "width": 1280,
+     "duration": 25.206,
+     "src": "/assets/images/SleepSpace/twitter/1563926600953249792_0.mp4",
+     "type": "video",
+     "gif": false
+    }
+   ]
+  }
+ ]
+}

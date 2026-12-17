@@ -65,4 +65,4 @@ Along the way I made a little tweening framework that grew into the [DUETween pl
 
 The entire project source code is available on github: [https://github.com/jaideng123/UnrealBowling](https://github.com/jaideng123/UnrealBowling)
 
-Twitter Progress Thread [https://x.com/JaidenG123/status/1507833805532327936](https://x.com/JaidenG123/status/1507833805532327936)
+{% include tweet-thread.html slug="yuubowling" %}

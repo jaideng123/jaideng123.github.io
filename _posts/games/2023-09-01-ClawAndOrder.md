@@ -58,6 +58,6 @@ Stacked together over 2 weeks for the [2023 Seattle Indies Slow Jam](https://itc
 
 **Project Length:** 2 weeks
 
-**TLDR Twitter Progress Thread:** [https://twitter.com/JaidenG123/status/1726311743763464466](https://twitter.com/JaidenG123/status/1726311743763464466)
+{% include tweet-thread.html slug="clawandorder" %}
 
-# [Read The Full Post-Mortem Here](http://localhost:4000/blog/2023/10/11/ClawAndOrderRetro/)
+# [Read The Full Post-Mortem Here](/blog/ClawAndOrderRetro/)

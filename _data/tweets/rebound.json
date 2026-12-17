@@ -1,0 +1,285 @@
+{
+ "slug": "rebound",
+ "game": "Rebound",
+ "root_id": "1457100600865275904",
+ "root_url": "https://x.com/JaidenG123/status/1457100600865275904",
+ "tweets": [
+  {
+   "id": "1457100600865275904",
+   "date": "Nov 6, 2021",
+   "date_iso": "2021-11-06 21:40:29",
+   "text_html": "Working on a game about repairing old books with some folks for the 2021 Seattle Indies Slow Jam <a href=\"https://x.com/hashtag/SIGJ\">#SIGJ</a>\nProgress Thread:",
+   "counts": {
+    "replies": 0,
+    "retweets": 0,
+    "likes": 4,
+    "views": 0
+   },
+   "media": []
+  },
+  {
+   "id": "1457101268199960580",
+   "date": "Nov 6, 2021",
+   "date_iso": "2021-11-06 21:43:08",
+   "text_html": "After watching hours of book repair videos on YouTube, I'm starting with a rough prototype for the very first step of cleaning the cover",
+   "counts": {
+    "replies": 1,
+    "retweets": 0,
+    "likes": 5,
+    "views": 0
+   },
+   "media": [
+    {
+     "url": "https://video.twimg.com/ext_tw_video/1457100647656935425/pu/vid/1280x720/qYri51eSDEW_mb77.mp4?tag=12",
+     "ext": "mp4",
+     "height": 720,
+     "width": 1280,
+     "duration": 38.526,
+     "src": "/assets/images/Rebound/twitter/1457101268199960580_0.mp4",
+     "type": "video",
+     "gif": false
+    }
+   ]
+  },
+  {
+   "id": "1457467907202379776",
+   "date": "Nov 7, 2021",
+   "date_iso": "2021-11-07 22:00:02",
+   "text_html": "Added steps to remove the binding and integrated with a wonderfully cozy environment created by <a href=\"https://x.com/bordenary\">@bordenary</a>",
+   "counts": {
+    "replies": 3,
+    "retweets": 0,
+    "likes": 2,
+    "views": 0
+   },
+   "media": [
+    {
+     "url": "https://video.twimg.com/ext_tw_video/1457467699265556480/pu/vid/1220x688/HDs2lwoh0Xuu84o2.mp4?tag=12",
+     "ext": "mp4",
+     "height": 688,
+     "width": 1220,
+     "duration": 43.37,
+     "src": "/assets/images/Rebound/twitter/1457467907202379776_0.mp4",
+     "type": "video",
+     "gif": false
+    }
+   ]
+  },
+  {
+   "id": "1457526652120956933",
+   "date": "Nov 8, 2021",
+   "date_iso": "2021-11-08 01:53:28",
+   "text_html": "Finally replaced my programmer art book with the much more workable model made by <a href=\"https://x.com/ZRubyWorks\">@ZRubyWorks</a>",
+   "counts": {
+    "replies": 1,
+    "retweets": 0,
+    "likes": 3,
+    "views": 0
+   },
+   "media": [
+    {
+     "url": "https://video.twimg.com/ext_tw_video/1457526368229478403/pu/vid/1240x694/SWr-BjGJtu0rPneU.mp4?tag=12",
+     "ext": "mp4",
+     "height": 694,
+     "width": 1240,
+     "duration": 39.612,
+     "src": "/assets/images/Rebound/twitter/1457526652120956933_0.mp4",
+     "type": "video",
+     "gif": false
+    }
+   ]
+  },
+  {
+   "id": "1457952315365748740",
+   "date": "Nov 9, 2021",
+   "date_iso": "2021-11-09 06:04:54",
+   "text_html": "New UI for players manipulate the book and use tools\n(Also in the background some cozy rain effects made by our producer <a href=\"https://x.com/BrandnGarcia\">@BrandnGarcia</a>)",
+   "counts": {
+    "replies": 1,
+    "retweets": 1,
+    "likes": 4,
+    "views": 0
+   },
+   "media": [
+    {
+     "url": "https://video.twimg.com/ext_tw_video/1457952279303131138/pu/vid/1244x698/8ZdHHfKE8zb_D9ja.mp4?tag=12",
+     "ext": "mp4",
+     "height": 698,
+     "width": 1244,
+     "duration": 34.858,
+     "src": "/assets/images/Rebound/twitter/1457952315365748740_0.mp4",
+     "type": "video",
+     "gif": false
+    }
+   ]
+  },
+  {
+   "id": "1457954706957815808",
+   "date": "Nov 9, 2021",
+   "date_iso": "2021-11-09 06:14:24",
+   "text_html": "As a bonus, here's a clip from the goofy paper prototype I did while trying to figure it out",
+   "counts": {
+    "replies": 2,
+    "retweets": 0,
+    "likes": 5,
+    "views": 0
+   },
+   "media": [
+    {
+     "url": "https://video.twimg.com/ext_tw_video/1457954664247222276/pu/vid/1280x720/GuxPkio3AlQUJCoM.mp4?tag=12",
+     "ext": "mp4",
+     "height": 720,
+     "width": 1280,
+     "duration": 14.743,
+     "src": "/assets/images/Rebound/twitter/1457954706957815808_0.mp4",
+     "type": "video",
+     "gif": false
+    }
+   ]
+  },
+  {
+   "id": "1459211730869899268",
+   "date": "Nov 12, 2021",
+   "date_iso": "2021-11-12 17:29:22",
+   "text_html": "Finally got the work-order card system working!\nThe card will guide the player through the kind of TLC each book will need and automatically track their progress",
+   "counts": {
+    "replies": 1,
+    "retweets": 0,
+    "likes": 1,
+    "views": 0
+   },
+   "media": [
+    {
+     "url": "https://video.twimg.com/ext_tw_video/1459211262005444613/pu/vid/1242x696/mQHqz4wo2-_obZNl.mp4?tag=12",
+     "ext": "mp4",
+     "height": 696,
+     "width": 1242,
+     "duration": 59.377,
+     "src": "/assets/images/Rebound/twitter/1459211730869899268_0.mp4",
+     "type": "video",
+     "gif": false
+    }
+   ]
+  },
+  {
+   "id": "1460027017009643521",
+   "date": "Nov 14, 2021",
+   "date_iso": "2021-11-14 23:29:01",
+   "text_html": "Finished with the last step of re-binding the book and adding endpapers, This one definitely took the longest to get working",
+   "counts": {
+    "replies": 1,
+    "retweets": 1,
+    "likes": 3,
+    "views": 0
+   },
+   "media": [
+    {
+     "url": "https://video.twimg.com/ext_tw_video/1460024477119516675/pu/vid/1250x700/vH0m5tjG2rAh-_50.mp4?tag=12",
+     "ext": "mp4",
+     "height": 700,
+     "width": 1250,
+     "duration": 36.797,
+     "src": "/assets/images/Rebound/twitter/1460027017009643521_0.mp4",
+     "type": "video",
+     "gif": false
+    }
+   ]
+  },
+  {
+   "id": "1460767145462095874",
+   "date": "Nov 17, 2021",
+   "date_iso": "2021-11-17 00:30:01",
+   "text_html": "Working on the overall flow of starting and finishing books\nAlso what is that radio (courtesy of <a href=\"https://x.com/ZRubyWorks\">@ZRubyWorks</a>) for?👀",
+   "counts": {
+    "replies": 1,
+    "retweets": 0,
+    "likes": 0,
+    "views": 0
+   },
+   "media": [
+    {
+     "url": "https://video.twimg.com/ext_tw_video/1460765873484951557/pu/vid/1280x718/Cb8dx5aqc6DkjWKU.mp4?tag=12",
+     "ext": "mp4",
+     "height": 718,
+     "width": 1280,
+     "duration": 18.196,
+     "src": "/assets/images/Rebound/twitter/1460767145462095874_0.mp4",
+     "type": "video",
+     "gif": false
+    }
+   ]
+  },
+  {
+   "id": "1461188510887514115",
+   "date": "Nov 18, 2021",
+   "date_iso": "2021-11-18 04:24:23",
+   "text_html": "One of the best things about a slow jam is you can make an actual tutorial for your game",
+   "counts": {
+    "replies": 1,
+    "retweets": 1,
+    "likes": 7,
+    "views": 0
+   },
+   "media": [
+    {
+     "url": "https://video.twimg.com/ext_tw_video/1461188085211820034/pu/vid/1280x714/Gt-CYGKOXPO-WeE2.mp4?tag=12",
+     "ext": "mp4",
+     "height": 714,
+     "width": 1280,
+     "duration": 29.042,
+     "src": "/assets/images/Rebound/twitter/1461188510887514115_0.mp4",
+     "type": "video",
+     "gif": false
+    }
+   ]
+  },
+  {
+   "id": "1461870500695580672",
+   "date": "Nov 20, 2021",
+   "date_iso": "2021-11-20 01:34:22",
+   "text_html": "Grab a cup of tea and get cozy with some beats by our composer <a href=\"https://x.com/lzklein\">@lzklein</a> \n(Also we have a name now!)",
+   "counts": {
+    "replies": 1,
+    "retweets": 2,
+    "likes": 4,
+    "views": 0
+   },
+   "media": [
+    {
+     "url": "https://video.twimg.com/ext_tw_video/1461870343035912195/pu/vid/1280x720/jgxsbvZ_H2MDSddn.mp4?tag=12",
+     "ext": "mp4",
+     "height": 1440,
+     "width": 2560,
+     "duration": 92.983,
+     "src": "/assets/images/Rebound/twitter/1461870500695580672_0.mp4",
+     "type": "video",
+     "gif": false
+    }
+   ]
+  },
+  {
+   "id": "1462229626915201033",
+   "date": "Nov 21, 2021",
+   "date_iso": "2021-11-21 01:21:24",
+   "text_html": "As the last big feature for the jam, we decided to give the player the option to take a break and enjoy some nice views around the shop",
+   "counts": {
+    "replies": 1,
+    "retweets": 0,
+    "likes": 3,
+    "views": 0
+   },
+   "media": [
+    {
+     "url": "https://video.twimg.com/ext_tw_video/1462229077738225669/pu/vid/1272x720/ATQVfG_3nZc_Kinc.mp4?tag=12",
+     "ext": "mp4",
+     "height": 720,
+     "width": 1272,
+     "duration": 29.941,
+     "src": "/assets/images/Rebound/twitter/1462229626915201033_0.mp4",
+     "type": "video",
+     "gif": false
+    }
+   ]
+  }
+ ]
+}

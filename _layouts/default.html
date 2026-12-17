@@ -56,7 +56,7 @@
     (function() {
     $('details').on('toggle', function(event) {
     var id = $(this).attr('id')
-    var isOpen = $(this).attr('open')
+    var isOpen = $(this).prop('open') ? 'open' : 'closed'
     console.log(id, isOpen)
     window.localStorage.setItem('details-'+id, isOpen)
     })

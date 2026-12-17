@@ -1,0 +1,192 @@
+// Self-hosted X (Twitter) thread embeds — light theme, matched to x.com
+$tweet-text: #0f1419;
+$tweet-secondary: #536471;
+$tweet-border: #eff3f4;
+$tweet-blue: #1d9bf0;
+$tweet-hover-bg: #f7f9f9;
+$tweet-like: #f91880;
+$tweet-retweet: #00ba7c;
+$tweet-avatar: 40px;
+$tweet-font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+
+.tweet-thread {
+  font-family: $tweet-font;
+  max-width: 600px;
+  margin: 1em 0;
+  background: #fff;
+  border: 1px solid $tweet-border;
+  border-radius: 16px;
+  color: $tweet-text;
+  font-size: 15px;
+  line-height: 1.3125;
+  overflow: hidden;
+  padding: 0; // override global details padding
+
+  &__expand {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 14px 0;
+    border: 0;
+    border-top: 1px solid $tweet-border;
+    background: transparent;
+    color: $tweet-secondary;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+
+    &:hover { background: $tweet-hover-bg; }
+
+    i { transition: transform 0.2s ease; }
+  }
+
+  &[open] &__expand i { transform: rotate(180deg); }
+
+  // folded: tease ~64px of the second tweet under the first
+  &:not([open]) .tweet-thread__tweets .tweet:nth-child(2) {
+    max-height: 64px;
+    overflow: hidden;
+    -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 28px), transparent);
+    mask-image: linear-gradient(to bottom, #000 calc(100% - 28px), transparent);
+  }
+
+
+
+  // ---- tweet list ----
+  &__tweets { border-top: 1px solid $tweet-border; }
+
+  .tweet {
+    display: flex;
+    gap: 12px;
+    padding: 12px 16px;
+
+    & + .tweet { border-top: 1px solid $tweet-border; }
+  }
+
+  &__avatar-col { flex-shrink: 0; }
+
+  .tweet__avatar {
+    width: $tweet-avatar;
+    height: $tweet-avatar;
+    border-radius: 50%;
+    display: block;
+  }
+
+  .tweet__main {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .tweet__head {
+    display: flex;
+    align-items: baseline;
+    gap: 4px;
+    flex-wrap: wrap;
+    line-height: 1.3125;
+  }
+
+  .tweet__name { font-weight: 700; }
+
+  .tweet__handle,
+  .tweet__dot,
+  .tweet__date {
+    color: $tweet-secondary;
+    text-decoration: none;
+
+    &:hover { text-decoration: underline; }
+  }
+
+  .tweet__date { font-size: 15px; }
+
+  .tweet__text {
+    margin-top: 2px;
+    white-space: pre-wrap;
+    overflow-wrap: break-word;
+
+    a {
+      color: $tweet-blue;
+      text-decoration: none;
+
+      &:hover { text-decoration: underline; }
+    }
+  }
+
+  // ---- media ----
+  .tweet__media {
+    margin-top: 12px;
+    border-radius: 12px;
+    overflow: hidden;
+    display: grid;
+    gap: 2px;
+
+    &--1 { grid-template-columns: 1fr; }
+    &--2 { grid-template-columns: 1fr 1fr; }
+    &--3, &--4 { grid-template-columns: 1fr 1fr; }
+  }
+
+  .tweet__media-item {
+    min-width: 0;
+
+    video, img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 0;
+      background: #000;
+    }
+
+    img { background: #fff; }
+
+    a { display: block; line-height: 0; }
+  }
+
+  // single media: round outer corners like X
+  .tweet__media--1 .tweet__media-item {
+    video, img { border-radius: 12px; }
+  }
+
+  // ---- action row ----
+  .tweet__actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 425px;
+    margin-top: 12px;
+    color: $tweet-secondary;
+    font-size: 15px;
+  }
+
+  .tweet__action {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    cursor: default;
+
+    i { font-size: 17px; }
+
+    &--reply:hover { color: $tweet-blue; }
+    &--retweet:hover { color: $tweet-retweet; }
+    &--like:hover { color: $tweet-like; }
+    &--views:hover { color: $tweet-blue; }
+  }
+
+  // folded state: bar + first tweet visible, rest hidden.
+  // Chromium hides <details> content via ::details-content (content-visibility:hidden);
+  // author CSS can override it. Firefox: graceful degradation (bar only).
+  &:not([open])::details-content {
+    content-visibility: visible;
+    height: auto;
+  }
+
+  &:not([open]) .tweet-thread__tweets {
+    display: block;
+
+    .tweet:not(:first-child):not(:nth-child(2)) { display: none; }
+  }
+
+  @media only screen and (max-width: 500px) {
+    .tweet { padding: 10px 12px; }
+    .tweet__actions { max-width: none; }
+  }
+}

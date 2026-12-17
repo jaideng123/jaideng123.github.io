@@ -52,7 +52,7 @@ Lovingly assembled over 72 hours for Ludum Dare 48
 
 **Project Length:** 3 days
 
-**TLDR Twitter Thread: [https://twitter.com/JaidenG123/status/1386049113448321025](https://twitter.com/JaidenG123/status/1386049113448321025)**
+{% include tweet-thread.html slug="deep-dig-pizza" %}
 
 After finishing Where's My Keys, the team I was on had such a blast working together that we decided to reunite for Ludum Dare 48!
 

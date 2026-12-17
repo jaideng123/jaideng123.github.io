@@ -1,0 +1,107 @@
+{% assign thread = site.data.tweets[include.slug] %}
+{% if thread %}
+<details class="tweet-thread" id="twitter-thread-{{ thread.slug }}">
+  <summary hidden></summary>
+  <div class="tweet-thread__tweets">
+    {% for tweet in thread.tweets %}
+    <article class="tweet">
+      <div class="tweet__avatar-col">
+        <img class="tweet__avatar" src="/assets/images/jaiden-twitter-avatar.jpg" alt="" loading="lazy" />
+      </div>
+      <div class="tweet__main">
+        <div class="tweet__head">
+          <span class="tweet__name">Jaiden Gerig</span>
+          <span class="tweet__handle">@JaidenG123</span>
+          <span class="tweet__dot">&middot;</span>
+          <a class="tweet__date" href="https://x.com/JaidenG123/status/{{ tweet.id }}" rel="noopener" target="_blank">{{ tweet.date }}</a>
+        </div>
+        {% if tweet.text_html and tweet.text_html != '' %}
+        <div class="tweet__text">{{ tweet.text_html }}</div>
+        {% endif %}
+        {% assign media = tweet.media %}
+        {% if media.size > 0 %}
+        <div class="tweet__media tweet__media--{{ media.size }}">
+          {% for m in media %}
+          <div class="tweet__media-item">
+            {% if m.type == 'video' %}
+            <video controls preload="metadata"{% if m.gif %} autoplay loop muted playsinline{% endif %}{% if m.width and m.height %} width="{{ m.width }}" height="{{ m.height }}"{% endif %}>
+              <source src="{{ m.src }}" type="video/mp4" />
+            </video>
+            {% else %}
+            <a href="{{ m.src }}" target="_blank" rel="noopener">
+              <img src="{{ m.src }}" alt="" loading="lazy"{% if m.width and m.height %} width="{{ m.width }}" height="{{ m.height }}"{% endif %} />
+            </a>
+            {% endif %}
+          </div>
+          {% endfor %}
+        </div>
+        {% endif %}
+        <div class="tweet__actions">
+          <span class="tweet__action tweet__action--reply" title="Reply">
+            <i class="far fa-comment" aria-hidden="true"></i>
+            {% if tweet.counts.replies > 0 %}<span class="tweet__count">{{ tweet.counts.replies }}</span>{% endif %}
+          </span>
+          <span class="tweet__action tweet__action--retweet" title="Repost">
+            <i class="fas fa-retweet" aria-hidden="true"></i>
+            {% if tweet.counts.retweets > 0 %}<span class="tweet__count">{{ tweet.counts.retweets }}</span>{% endif %}
+          </span>
+          <span class="tweet__action tweet__action--like" title="Like">
+            <i class="far fa-heart" aria-hidden="true"></i>
+            {% if tweet.counts.likes > 0 %}<span class="tweet__count">{{ tweet.counts.likes }}</span>{% endif %}
+          </span>
+          {% if tweet.counts.views > 0 %}
+          <span class="tweet__action tweet__action--views" title="View">
+            <i class="fas fa-signal" aria-hidden="true"></i>
+            <span class="tweet__count">{{ tweet.counts.views }}</span>
+          </span>
+          {% endif %}
+        </div>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+  <button type="button" class="tweet-thread__expand" aria-expanded="false" aria-label="Expand thread">
+    <i class="fas fa-chevron-down" aria-hidden="true"></i>
+  </button>
+</details>
+<script>
+(function() {
+  var d = document.getElementById('twitter-thread-{{ thread.slug }}');
+  if (!d) return;
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var busy = false;
+  var btn = d.querySelector('.tweet-thread__expand');
+  d.addEventListener('toggle', function() {
+    btn.setAttribute('aria-expanded', d.open ? 'true' : 'false');
+    btn.setAttribute('aria-label', d.open ? 'Collapse thread' : 'Expand thread');
+  });
+  btn.addEventListener('click', function() {
+    if (reduce || busy) { d.open = !d.open; return; }
+    var wrap = d.querySelector('.tweet-thread__tweets');
+    if (d.open) {
+      // fold: snap folded, measure, then animate wrapper down to it
+      var hOpen = wrap.offsetHeight;
+      d.open = false;
+      var hFold = wrap.offsetHeight;
+      if (hOpen === hFold) return;
+      busy = true;
+      wrap.style.overflow = 'hidden';
+      var anim = wrap.animate([{ height: hOpen + 'px' }, { height: hFold + 'px' }], { duration: 220, easing: 'ease-in' });
+      anim.onfinish = function() { wrap.style.overflow = ''; busy = false; };
+    } else {
+      // unfold: capture folded height, open, then grow to full
+      var hFold0 = wrap.offsetHeight;
+      d.open = true;
+      requestAnimationFrame(function() {
+        var hOpen = wrap.offsetHeight;
+        if (hOpen === hFold0) return;
+        busy = true;
+        wrap.style.overflow = 'hidden';
+        var anim = wrap.animate([{ height: hFold0 + 'px' }, { height: hOpen + 'px' }], { duration: 260, easing: 'ease-out' });
+        anim.onfinish = function() { wrap.style.overflow = ''; busy = false; };
+      });
+    }
+  });
+})();
+</script>
+{% endif %}

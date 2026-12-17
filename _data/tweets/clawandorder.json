@@ -1,0 +1,237 @@
+{
+ "slug": "clawandorder",
+ "game": "ClawAndOrder",
+ "root_id": "1726311743763464466",
+ "root_url": "https://x.com/JaidenG123/status/1726311743763464466",
+ "tweets": [
+  {
+   "id": "1726311743763464466",
+   "date": "Nov 19, 2023",
+   "date_iso": "2023-11-19 18:49:27",
+   "text_html": "Spent the last 2 weeks making a game for the yearly <a href=\"https://x.com/SeattleIndies\">@SeattleIndies</a> Slow Jam with the usual crew\nBig Ol' Progress 🧵:",
+   "counts": {
+    "replies": 0,
+    "retweets": 0,
+    "likes": 7,
+    "views": 0
+   },
+   "media": []
+  },
+  {
+   "id": "1726311745818624087",
+   "date": "Nov 19, 2023",
+   "date_iso": "2023-11-19 18:49:28",
+   "text_html": "We wanted to use this as an opportunity to collectively learn <a href=\"https://x.com/godotengine\">@godotengine</a> so we decided early on to keep our scope small\nWhat we landed on was a silly concept around an arcade machine where you build a ridiculous, towering burger.\nFirst Prototype:",
+   "counts": {
+    "replies": 1,
+    "retweets": 0,
+    "likes": 1,
+    "views": 59
+   },
+   "media": [
+    {
+     "url": "https://video.twimg.com/ext_tw_video/1726310321340764160/pu/vid/avc1/1140x636/ods1vlkWYrfdoutH.mp4?tag=12",
+     "ext": "mp4",
+     "height": 636,
+     "width": 1140,
+     "duration": 22.529,
+     "src": "/assets/images/ClawAndOrder/twitter/1726311745818624087_0.mp4",
+     "type": "video",
+     "gif": false
+    }
+   ]
+  },
+  {
+   "id": "1726311749539008574",
+   "date": "Nov 19, 2023",
+   "date_iso": "2023-11-19 18:49:29",
+   "text_html": "Our first prototype was pretty fun (at least to us) so we moved on to building out the environment and more ingredients.\nOne thing we had a lot of back and forth on was whether we wanted a follow vs overhead camera, pictured below is a build I made to compare the two:",
+   "counts": {
+    "replies": 1,
+    "retweets": 0,
+    "likes": 0,
+    "views": 64
+   },
+   "media": [
+    {
+     "url": "https://video.twimg.com/ext_tw_video/1726310472864120832/pu/vid/avc1/1144x640/a5YgA9xrPexUS1pk.mp4?tag=12",
+     "ext": "mp4",
+     "height": 640,
+     "width": 1144,
+     "duration": 22.484,
+     "src": "/assets/images/ClawAndOrder/twitter/1726311749539008574_0.mp4",
+     "type": "video",
+     "gif": false
+    }
+   ]
+  },
+  {
+   "id": "1726311753326416154",
+   "date": "Nov 19, 2023",
+   "date_iso": "2023-11-19 18:49:29",
+   "text_html": "The stacking was fun but eventually the physics would give out, so we needed a way for the player to keep the tower going.\nToothpicks to the rescue!\nThese bad boys freeze the lower portion of the stack and act as a resource for the player to juggle while stacking",
+   "counts": {
+    "replies": 2,
+    "retweets": 0,
+    "likes": 0,
+    "views": 71
+   },
+   "media": [
+    {
+     "url": "https://video.twimg.com/ext_tw_video/1726310563435909120/pu/vid/avc1/1144x640/tqhbXr5LS_bK3d5Q.mp4?tag=12",
+     "ext": "mp4",
+     "height": 640,
+     "width": 1144,
+     "duration": 25.693,
+     "src": "/assets/images/ClawAndOrder/twitter/1726311753326416154_0.mp4",
+     "type": "video",
+     "gif": false
+    }
+   ]
+  },
+  {
+   "id": "1726311756069502978",
+   "date": "Nov 19, 2023",
+   "date_iso": "2023-11-19 18:49:30",
+   "text_html": "The toothpicks finally gave us the big, dumb towers we were after so we made a sequence to celebrate them:",
+   "counts": {
+    "replies": 1,
+    "retweets": 0,
+    "likes": 0,
+    "views": 47
+   },
+   "media": [
+    {
+     "url": "https://video.twimg.com/ext_tw_video/1726310675394576384/pu/vid/avc1/1274x714/_jNO1BC34_X-kCAF.mp4?tag=12",
+     "ext": "mp4",
+     "height": 714,
+     "width": 1274,
+     "duration": 7.678,
+     "src": "/assets/images/ClawAndOrder/twitter/1726311756069502978_0.mp4",
+     "type": "video",
+     "gif": false
+    }
+   ]
+  },
+  {
+   "id": "1726311758867103769",
+   "date": "Nov 19, 2023",
+   "date_iso": "2023-11-19 18:49:31",
+   "text_html": "Want to pause to show off an idea our VFX Artist <a href=\"https://x.com/BrandnGarcia\">@BrandnGarcia</a> had to make the particles match the ingredients.\nThis took &lt;5 minutes for me to implement but is one of my favorite things in the game",
+   "counts": {
+    "replies": 1,
+    "retweets": 0,
+    "likes": 2,
+    "views": 118
+   },
+   "media": [
+    {
+     "url": "https://video.twimg.com/ext_tw_video/1726310840264171520/pu/vid/avc1/1144x644/Opsy5qE7eRALSh17.mp4?tag=12",
+     "ext": "mp4",
+     "height": 644,
+     "width": 1144,
+     "duration": 39.538,
+     "src": "/assets/images/ClawAndOrder/twitter/1726311758867103769_0.mp4",
+     "type": "video",
+     "gif": false
+    }
+   ]
+  },
+  {
+   "id": "1726311781696737498",
+   "date": "Nov 19, 2023",
+   "date_iso": "2023-11-19 18:49:36",
+   "text_html": "Probably the biggest challenge design/engineering-wise came from dealing with setting the height for the player character.\nIt's very easy to end up in a state where you're either so close you're bumping off ingredients or so high you can't see what you're dropping onto",
+   "counts": {
+    "replies": 1,
+    "retweets": 0,
+    "likes": 0,
+    "views": 57
+   },
+   "media": [
+    {
+     "url": "https://video.twimg.com/ext_tw_video/1726310928038371328/pu/vid/avc1/1272x712/NAe_iae-fZiOB2Nf.mp4?tag=12",
+     "ext": "mp4",
+     "height": 712,
+     "width": 1272,
+     "duration": 27.524,
+     "src": "/assets/images/ClawAndOrder/twitter/1726311781696737498_0.mp4",
+     "type": "video",
+     "gif": false
+    }
+   ]
+  },
+  {
+   "id": "1726312333495165133",
+   "date": "Nov 19, 2023",
+   "date_iso": "2023-11-19 18:51:48",
+   "text_html": "This took about 5 full iterations, many of which required lots of manual tweaking but in the end, I landed on a system that uses the bounding boxes of the ingredients to consistently guarantee a buffer with no tuning required!",
+   "counts": {
+    "replies": 1,
+    "retweets": 0,
+    "likes": 0,
+    "views": 49
+   },
+   "media": [
+    {
+     "url": "https://video.twimg.com/ext_tw_video/1726312289375252480/pu/vid/avc1/1270x712/xMR3clFlInvFUGbf.mp4?tag=12",
+     "ext": "mp4",
+     "height": 712,
+     "width": 1270,
+     "duration": 27.841,
+     "src": "/assets/images/ClawAndOrder/twitter/1726312333495165133_0.mp4",
+     "type": "video",
+     "gif": false
+    }
+   ]
+  },
+  {
+   "id": "1726312472435642596",
+   "date": "Nov 19, 2023",
+   "date_iso": "2023-11-19 18:52:21",
+   "text_html": "🔊ON\nWe also started hooking in some of the tunes from our Master Sound Dude: <a href=\"https://x.com/lzklein\">@lzklein</a> which really started to make our fictional arcade machine come to life!",
+   "counts": {
+    "replies": 1,
+    "retweets": 0,
+    "likes": 0,
+    "views": 48
+   },
+   "media": [
+    {
+     "url": "https://video.twimg.com/ext_tw_video/1726312440298913792/pu/vid/avc1/852x480/325qzuEwqVfxttjA.mp4?tag=12",
+     "ext": "mp4",
+     "height": 480,
+     "width": 852,
+     "duration": 22.266,
+     "src": "/assets/images/ClawAndOrder/twitter/1726312472435642596_0.mp4",
+     "type": "video",
+     "gif": false
+    }
+   ]
+  },
+  {
+   "id": "1726312928453021709",
+   "date": "Nov 19, 2023",
+   "date_iso": "2023-11-19 18:54:10",
+   "text_html": "<a href=\"https://x.com/lzklein\">@lzklein</a> Also just wanted to shout out all the wonderful little touches our Artist <a href=\"https://x.com/bordenary\">@bordenary</a> put in our environments to really make them sparkle like the Burger Judge &amp; French Fry Jury!",
+   "counts": {
+    "replies": 1,
+    "retweets": 0,
+    "likes": 1,
+    "views": 53
+   },
+   "media": [
+    {
+     "url": "https://video.twimg.com/ext_tw_video/1726312851256881152/pu/vid/avc1/1262x694/q1Kz6RimSV2P8lWP.mp4?tag=12",
+     "ext": "mp4",
+     "height": 694,
+     "width": 1262,
+     "duration": 14.487,
+     "src": "/assets/images/ClawAndOrder/twitter/1726312928453021709_0.mp4",
+     "type": "video",
+     "gif": false
+    }
+   ]
+  }
+ ]
+}

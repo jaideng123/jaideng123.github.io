@@ -58,4 +58,4 @@ Procedurally Generated over a week for the [7 Day Roguelike Challenge 2023](http
 
 **Project Length:** 2 weeks
 
-**TLDR Twitter Progress Thread:** [https://twitter.com/JaidenG123/status/1632600842753949696](https://twitter.com/JaidenG123/status/1632600842753949696)
+{% include tweet-thread.html slug="roguehike" %}

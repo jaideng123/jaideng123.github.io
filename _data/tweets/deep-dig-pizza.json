@@ -1,0 +1,200 @@
+{
+ "slug": "deep-dig-pizza",
+ "game": "DeepDigPizza",
+ "root_id": "1386049113448321025",
+ "root_url": "https://x.com/JaidenG123/status/1386049113448321025",
+ "tweets": [
+  {
+   "id": "1386049113448321025",
+   "date": "Apr 24, 2021",
+   "date_iso": "2021-04-24 20:07:14",
+   "text_html": "Working on a Cooking+Mining game called Deep Dig Pizza for <a href=\"https://x.com/hashtag/LD48\">#LD48</a> <a href=\"https://x.com/hashtag/LDJAM\">#LDJAM</a> \nSo far I have a basic digging mechanic, stay tuned for more!",
+   "counts": {
+    "replies": 1,
+    "retweets": 1,
+    "likes": 11,
+    "views": 0
+   },
+   "media": [
+    {
+     "url": "https://video.twimg.com/ext_tw_video/1386048377297666051/pu/vid/1118x714/--PeLJgK97UP0QEF.mp4?tag=12",
+     "ext": "mp4",
+     "height": 714,
+     "width": 1118,
+     "duration": 7.15,
+     "src": "/assets/images/DeepDigPizza/twitter/1386049113448321025_0.mp4",
+     "type": "video",
+     "gif": false
+    }
+   ]
+  },
+  {
+   "id": "1386121494015578113",
+   "date": "Apr 25, 2021",
+   "date_iso": "2021-04-25 00:54:51",
+   "text_html": "Integrated some wonderful art done by some of my collaborators\n<a href=\"https://x.com/bordenary\">@bordenary</a> \n<a href=\"https://x.com/BrandnGarcia\">@BrandnGarcia</a> \n<a href=\"https://x.com/ZRubyWorks\">@ZRubyWorks</a>",
+   "counts": {
+    "replies": 1,
+    "retweets": 0,
+    "likes": 1,
+    "views": 0
+   },
+   "media": [
+    {
+     "url": "https://video.twimg.com/ext_tw_video/1386121007434330114/pu/vid/1280x704/OMomFKQQyTsAQ6H9.mp4?tag=12",
+     "ext": "mp4",
+     "height": 704,
+     "width": 1280,
+     "duration": 7.176,
+     "src": "/assets/images/DeepDigPizza/twitter/1386121494015578113_0.mp4",
+     "type": "video",
+     "gif": false
+    }
+   ]
+  },
+  {
+   "id": "1386152694457331717",
+   "date": "Apr 25, 2021",
+   "date_iso": "2021-04-25 02:58:50",
+   "text_html": "Adding some JUICE",
+   "counts": {
+    "replies": 1,
+    "retweets": 0,
+    "likes": 1,
+    "views": 0
+   },
+   "media": [
+    {
+     "url": "https://video.twimg.com/ext_tw_video/1386152603424157701/pu/vid/1280x710/uzCVfompYQsQXHVn.mp4?tag=12",
+     "ext": "mp4",
+     "height": 710,
+     "width": 1280,
+     "duration": 7.154,
+     "src": "/assets/images/DeepDigPizza/twitter/1386152694457331717_0.mp4",
+     "type": "video",
+     "gif": false
+    }
+   ]
+  },
+  {
+   "id": "1386152925920043010",
+   "date": "Apr 25, 2021",
+   "date_iso": "2021-04-25 02:59:45",
+   "text_html": "Bonus clip",
+   "counts": {
+    "replies": 1,
+    "retweets": 0,
+    "likes": 0,
+    "views": 0
+   },
+   "media": [
+    {
+     "url": "https://video.twimg.com/ext_tw_video/1386152862971883524/pu/vid/1280x686/fRslfENN9cj0C6ZJ.mp4?tag=12",
+     "ext": "mp4",
+     "height": 686,
+     "width": 1280,
+     "duration": 5.626,
+     "src": "/assets/images/DeepDigPizza/twitter/1386152925920043010_0.mp4",
+     "type": "video",
+     "gif": false
+    }
+   ]
+  },
+  {
+   "id": "1386477341086339072",
+   "date": "Apr 26, 2021",
+   "date_iso": "2021-04-26 00:28:52",
+   "text_html": "Integrated with the order system whipped up by <a href=\"https://x.com/BMMader\">@BMMader</a>!",
+   "counts": {
+    "replies": 2,
+    "retweets": 0,
+    "likes": 1,
+    "views": 0
+   },
+   "media": [
+    {
+     "url": "https://video.twimg.com/ext_tw_video/1386476233991462913/pu/vid/1280x718/D8HnriVCxdmibRhq.mp4?tag=12",
+     "ext": "mp4",
+     "height": 718,
+     "width": 1280,
+     "duration": 7.181,
+     "src": "/assets/images/DeepDigPizza/twitter/1386477341086339072_0.mp4",
+     "type": "video",
+     "gif": false
+    }
+   ]
+  },
+  {
+   "id": "1386508030208974849",
+   "date": "Apr 26, 2021",
+   "date_iso": "2021-04-26 02:30:49",
+   "text_html": "Can you spot the bug?",
+   "counts": {
+    "replies": 1,
+    "retweets": 0,
+    "likes": 0,
+    "views": 0
+   },
+   "media": [
+    {
+     "url": "https://video.twimg.com/ext_tw_video/1386507043784118272/pu/vid/1280x714/INtkkkUOiOPp_1ik.mp4?tag=12",
+     "ext": "mp4",
+     "height": 714,
+     "width": 1280,
+     "duration": 7.165,
+     "src": "/assets/images/DeepDigPizza/twitter/1386508030208974849_0.mp4",
+     "type": "video",
+     "gif": false
+    }
+   ]
+  },
+  {
+   "id": "1386794307022069761",
+   "date": "Apr 26, 2021",
+   "date_iso": "2021-04-26 21:28:22",
+   "text_html": "Took some time this morning to flesh out the cooking\n\nSoon you too will be able to live out your dreams of working at a strip-mall Domino's",
+   "counts": {
+    "replies": 1,
+    "retweets": 0,
+    "likes": 0,
+    "views": 0
+   },
+   "media": [
+    {
+     "url": "https://video.twimg.com/ext_tw_video/1386793816632356864/pu/vid/1280x712/cL8pJFkSvHKNetmz.mp4?tag=12",
+     "ext": "mp4",
+     "height": 712,
+     "width": 1280,
+     "duration": 7.17,
+     "src": "/assets/images/DeepDigPizza/twitter/1386794307022069761_0.mp4",
+     "type": "video",
+     "gif": false
+    }
+   ]
+  },
+  {
+   "id": "1386799807444885508",
+   "date": "Apr 26, 2021",
+   "date_iso": "2021-04-26 21:50:14",
+   "text_html": "Also our composer <a href=\"https://x.com/lzklein\">@lzklein</a> did some amazing work blending between music tracks based on depth, be sure to give it a listen",
+   "counts": {
+    "replies": 1,
+    "retweets": 0,
+    "likes": 1,
+    "views": 0
+   },
+   "media": [
+    {
+     "url": "https://video.twimg.com/ext_tw_video/1386799508198068228/pu/vid/1280x720/-I-v8xMZTg4a6PzF.mp4?tag=12",
+     "ext": "mp4",
+     "height": 720,
+     "width": 1280,
+     "duration": 24.233,
+     "src": "/assets/images/DeepDigPizza/twitter/1386799807444885508_0.mp4",
+     "type": "video",
+     "gif": false
+    }
+   ]
+  }
+ ]
+}

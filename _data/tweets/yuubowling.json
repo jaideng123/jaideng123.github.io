@@ -1,0 +1,320 @@
+{
+ "slug": "yuubowling",
+ "game": "YuuBowling",
+ "root_id": "1507833805532327936",
+ "root_url": "https://x.com/JaidenG123/status/1507833805532327936",
+ "tweets": [
+  {
+   "id": "1507833805532327936",
+   "date": "Mar 26, 2022",
+   "date_iso": "2022-03-26 21:36:08",
+   "text_html": "Dipping my toes into the Unreal Engine-verse with a little bowling game\nYEET",
+   "counts": {
+    "replies": 1,
+    "retweets": 0,
+    "likes": 9,
+    "views": 0
+   },
+   "media": [
+    {
+     "url": "https://video.twimg.com/ext_tw_video/1507830823638032387/pu/vid/846x720/5GL6zzXanobCzWBk.mp4?tag=14",
+     "ext": "mp4",
+     "height": 720,
+     "width": 846,
+     "duration": 5.043,
+     "src": "/assets/images/YuuBowling/twitter/1507833805532327936_0.mp4",
+     "type": "video",
+     "gif": false
+    }
+   ]
+  },
+  {
+   "id": "1513918051409747968",
+   "date": "Apr 12, 2022",
+   "date_iso": "2022-04-12 16:32:45",
+   "text_html": "Progress Update:\nI've added more control to the bowl, trying to capture that \"Wii Sports Bowling but with a mouse\" feel",
+   "counts": {
+    "replies": 1,
+    "retweets": 0,
+    "likes": 3,
+    "views": 0
+   },
+   "media": [
+    {
+     "url": "https://video.twimg.com/ext_tw_video/1513911361666879488/pu/vid/580x680/JCiywvNtqhUoHHnN.mp4?tag=14",
+     "ext": "mp4",
+     "height": 680,
+     "width": 580,
+     "duration": 6.475,
+     "src": "/assets/images/YuuBowling/twitter/1513918051409747968_0.mp4",
+     "type": "video",
+     "gif": false
+    }
+   ]
+  },
+  {
+   "id": "1515143181582577665",
+   "date": "Apr 16, 2022",
+   "date_iso": "2022-04-16 01:40:59",
+   "text_html": "You've tried First Person Shooters, but are you bad enough gamer to take on a First Person Bowler?",
+   "counts": {
+    "replies": 3,
+    "retweets": 2,
+    "likes": 15,
+    "views": 0
+   },
+   "media": [
+    {
+     "url": "https://video.twimg.com/ext_tw_video/1515142709618503682/pu/vid/594x694/wg_iD3diOPMzpit9.mp4?tag=14",
+     "ext": "mp4",
+     "height": 694,
+     "width": 594,
+     "duration": 5.032,
+     "src": "/assets/images/YuuBowling/twitter/1515143181582577665_0.mp4",
+     "type": "video",
+     "gif": false
+    }
+   ]
+  },
+  {
+   "id": "1544383589214666752",
+   "date": "Jul 5, 2022",
+   "date_iso": "2022-07-05 18:11:55",
+   "text_html": "Finally had some time to come back to this project\nSome of the cool shit I added:\n📹Camera transitions\n💫Adding spin\n📏Decal shot guide",
+   "counts": {
+    "replies": 1,
+    "retweets": 2,
+    "likes": 6,
+    "views": 0
+   },
+   "media": [
+    {
+     "url": "https://video.twimg.com/ext_tw_video/1544382049246519296/pu/vid/956x720/F8HkfTPeRMeJaGIC.mp4?tag=14",
+     "ext": "mp4",
+     "height": 720,
+     "width": 956,
+     "duration": 10.059,
+     "src": "/assets/images/YuuBowling/twitter/1544383589214666752_0.mp4",
+     "type": "video",
+     "gif": false
+    }
+   ]
+  },
+  {
+   "id": "1652372195447033857",
+   "date": "Apr 29, 2023",
+   "date_iso": "2023-04-29 18:00:05",
+   "text_html": "Back on my bowlshit\nGot more of the pin mechanics working, Blueprints have been very handy for managing overall flow",
+   "counts": {
+    "replies": 3,
+    "retweets": 0,
+    "likes": 2,
+    "views": 164
+   },
+   "media": [
+    {
+     "url": "https://video.twimg.com/ext_tw_video/1652370759455735808/pu/vid/1280x718/7MRLeGDOnIYV1nXy.mp4?tag=12",
+     "ext": "mp4",
+     "height": 718,
+     "width": 1280,
+     "duration": 18.276,
+     "src": "/assets/images/YuuBowling/twitter/1652372195447033857_0.mp4",
+     "type": "video",
+     "gif": false
+    }
+   ]
+  },
+  {
+   "id": "1657619221822713856",
+   "date": "May 14, 2023",
+   "date_iso": "2023-05-14 05:29:54",
+   "text_html": "Modern Bowlfare 2",
+   "counts": {
+    "replies": 2,
+    "retweets": 0,
+    "likes": 7,
+    "views": 117
+   },
+   "media": [
+    {
+     "url": "https://video.twimg.com/ext_tw_video/1657619168911585280/pu/vid/1002x540/H2LRAKlpm5OjQyA3.mp4?tag=12",
+     "ext": "mp4",
+     "height": 540,
+     "width": 1002,
+     "duration": 8.494,
+     "src": "/assets/images/YuuBowling/twitter/1657619221822713856_0.mp4",
+     "type": "video",
+     "gif": false
+    }
+   ]
+  },
+  {
+   "id": "1701102867472683082",
+   "date": "Sep 11, 2023",
+   "date_iso": "2023-09-11 05:18:23",
+   "text_html": "Decided to a do a mobile build and it feels really good???\n(Also setting up Android builds in Unreal is💀)",
+   "counts": {
+    "replies": 1,
+    "retweets": 0,
+    "likes": 3,
+    "views": 84
+   },
+   "media": [
+    {
+     "url": "https://video.twimg.com/ext_tw_video/1701102714938376192/pu/vid/avc1/720x1600/US1IPGvmSalXN_hE.mp4?tag=12",
+     "ext": "mp4",
+     "height": 2400,
+     "width": 1080,
+     "duration": 17.802,
+     "src": "/assets/images/YuuBowling/twitter/1701102867472683082_0.mp4",
+     "type": "video",
+     "gif": false
+    }
+   ]
+  },
+  {
+   "id": "1701462489471607294",
+   "date": "Sep 12, 2023",
+   "date_iso": "2023-09-12 05:07:23",
+   "text_html": "<a href=\"https://x.com/xewlupus\">@xewlupus</a> Oh man, that's got some weight to it now",
+   "counts": {
+    "replies": 0,
+    "retweets": 0,
+    "likes": 1,
+    "views": 43
+   },
+   "media": [
+    {
+     "url": "https://video.twimg.com/ext_tw_video/1701462132339187712/pu/vid/avc1/878x704/W7byUn6-jTVmKT0R.mp4?tag=12",
+     "ext": "mp4",
+     "height": 704,
+     "width": 878,
+     "duration": 7.561,
+     "src": "/assets/images/YuuBowling/twitter/1701462489471607294_0.mp4",
+     "type": "video",
+     "gif": false
+    }
+   ]
+  },
+  {
+   "id": "1710723397981020280",
+   "date": "Oct 7, 2023",
+   "date_iso": "2023-10-07 18:26:56",
+   "text_html": "Finally got around to the rest of the bowling controls and UI elements",
+   "counts": {
+    "replies": 1,
+    "retweets": 0,
+    "likes": 0,
+    "views": 61
+   },
+   "media": [
+    {
+     "url": "https://video.twimg.com/ext_tw_video/1710722081934237696/pu/vid/avc1/962x720/HRUw2dnVHGIClL9t.mp4?tag=12",
+     "ext": "mp4",
+     "height": 720,
+     "width": 962,
+     "duration": 16.856,
+     "src": "/assets/images/YuuBowling/twitter/1710723397981020280_0.mp4",
+     "type": "video",
+     "gif": false
+    }
+   ]
+  },
+  {
+   "id": "1713264359873663256",
+   "date": "Oct 14, 2023",
+   "date_iso": "2023-10-14 18:43:48",
+   "text_html": "FROM DOWNTOWN!",
+   "counts": {
+    "replies": 1,
+    "retweets": 0,
+    "likes": 1,
+    "views": 61
+   },
+   "media": [
+    {
+     "url": "https://video.twimg.com/ext_tw_video/1713264218093625344/pu/vid/avc1/1280x720/0zeh_IobdjsoUlMC.mp4?tag=12",
+     "ext": "mp4",
+     "height": 720,
+     "width": 1280,
+     "duration": 5.966,
+     "src": "/assets/images/YuuBowling/twitter/1713264359873663256_0.mp4",
+     "type": "video",
+     "gif": false
+    }
+   ]
+  },
+  {
+   "id": "1748824983776973290",
+   "date": "Jan 20, 2024",
+   "date_iso": "2024-01-20 21:49:02",
+   "text_html": "Lots of progress on the look &amp; feel of the game\nI was able to create the whole environment and the mii-like character with Modeling Mode + CubeGrid\n(Also shout out to <a href=\"https://x.com/ZappForThat\">@ZappForThat</a> for teaching me about depth fades and HDR effects)",
+   "counts": {
+    "replies": 1,
+    "retweets": 0,
+    "likes": 1,
+    "views": 121
+   },
+   "media": [
+    {
+     "url": "https://video.twimg.com/ext_tw_video/1748823239760171008/pu/vid/avc1/1028x720/nTxmHGImgqT-zD-G.mp4?tag=12",
+     "ext": "mp4",
+     "height": 720,
+     "width": 1028,
+     "duration": 11.549,
+     "src": "/assets/images/YuuBowling/twitter/1748824983776973290_0.mp4",
+     "type": "video",
+     "gif": false
+    }
+   ]
+  },
+  {
+   "id": "1750023198945767873",
+   "date": "Jan 24, 2024",
+   "date_iso": "2024-01-24 05:10:19",
+   "text_html": "And what would a bowling game be without some funny lil guys?",
+   "counts": {
+    "replies": 1,
+    "retweets": 0,
+    "likes": 2,
+    "views": 76
+   },
+   "media": [
+    {
+     "url": "https://video.twimg.com/ext_tw_video/1750022949426614272/pu/vid/avc1/584x572/y81hmrXJBcGXa_cC.mp4?tag=12",
+     "ext": "mp4",
+     "height": 572,
+     "width": 584,
+     "duration": 24.517,
+     "src": "/assets/images/YuuBowling/twitter/1750023198945767873_0.mp4",
+     "type": "video",
+     "gif": false
+    }
+   ]
+  },
+  {
+   "id": "1821046945668059425",
+   "date": "Aug 7, 2024",
+   "date_iso": "2024-08-07 04:53:19",
+   "text_html": "Max Pin 2: The Fall of Max Pin",
+   "counts": {
+    "replies": 0,
+    "retweets": 0,
+    "likes": 4,
+    "views": 39
+   },
+   "media": [
+    {
+     "url": "https://video.twimg.com/ext_tw_video/1821046588619550720/pu/vid/avc1/1020x720/xBsoNnfVk4_8ACkP.mp4?tag=12",
+     "ext": "mp4",
+     "height": 830,
+     "width": 1176,
+     "duration": 12.693,
+     "src": "/assets/images/YuuBowling/twitter/1821046945668059425_0.mp4",
+     "type": "video",
+     "gif": false
+    }
+   ]
+  }
+ ]
+}
